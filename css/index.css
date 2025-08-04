@@ -1,0 +1,674 @@
+@import "https://fonts.googleapis.com/css?family=Poppins";
+
+/* Dark Theme Base Styles */
+:root {
+  --dark-bg: #121212;
+  --darker-bg: #0a0a0a;
+  --card-bg: #1e1e1e;
+  --text-primary: #ffffff;
+  --text-secondary: #aaaaaa;
+  --accent-color: #0071e3;
+  --accent-hover: #2997ff;
+  --glass-effect: rgba(30, 30, 30, 0.7);
+}
+
+/* HTML Page */
+body {
+  overflow-x: hidden;
+  margin: 0px;
+  padding: 0px;
+  font-family: -apple-system, BlinkMacSystemFont, "Poppins", "Helvetica", "Arial";
+  background-color: var(--dark-bg);
+  color: var(--text-primary);
+  transition: background-color 0.5s ease;
+}
+
+.dark-theme {
+  position: relative;
+  min-height: 100vh;
+}
+
+a {
+  text-decoration: none;
+  color: var(--accent-color);
+  transition: color 0.3s ease;
+}
+
+a:hover {
+  color: var(--accent-hover);
+  text-decoration: underline;
+}
+
+/* Particles Background */
+.particles {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: radial-gradient(circle at center, 
+    rgba(20, 20, 20, 0.8) 0%, 
+    rgba(10, 10, 10, 0.9) 100%);
+  z-index: -1;
+  opacity: 0.5;
+}
+
+/* Glass Navbar Styles */
+.glass-nav {
+  padding: 0px;
+  position: fixed;
+  top: 0;
+  left: 0;
+  height: 7vh;
+  width: 100%;
+  background-color: var(--glass-effect);
+  -webkit-backdrop-filter: blur(15px);
+  backdrop-filter: blur(15px);
+  z-index: 100;
+  box-shadow: 0 2px 30px rgba(0, 0, 0, 0.3);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+  transition: all 0.3s ease;
+}
+
+.glass-nav:hover {
+  background-color: rgba(30, 30, 30, 0.85);
+}
+
+.navlinks {
+  display: flex;
+  justify-content: center;
+  flex-direction: row;
+  list-style-type: none;
+  flex-wrap: wrap;
+  margin: 0px;
+  padding: 0px;
+  font-size: 13px;
+  padding: 12px;
+}
+
+.navicon {
+  margin-left: 25px;
+  transition: transform 0.3s ease;
+}
+
+.navicon:hover {
+  transform: scale(1.1);
+}
+
+.navlink {
+  margin-inline: 15px;
+  color: var(--text-secondary);
+  transition: color 0.3s ease;
+  position: relative;
+}
+
+.navlink:hover {
+  color: var(--text-primary);
+}
+
+.navlink::after {
+  content: '';
+  position: absolute;
+  bottom: -5px;
+  left: 0;
+  width: 0;
+  height: 2px;
+  background-color: var(--accent-color);
+  transition: width 0.3s ease;
+}
+
+.navlink:hover::after {
+  width: 100%;
+}
+
+.responsivediv {
+  display: flex;
+}
+
+.respnavbar {
+  display: none;
+}
+
+.applelogo {
+  margin-inline: 25px;
+  margin-top: -2.9px;
+  transition: transform 0.3s ease;
+}
+
+.applelogo:hover {
+  transform: scale(1.1);
+}
+
+/* The info box below the Navbar */
+.infobartext {
+  margin-top: 50px;
+  text-align: center;
+  display: flex;
+  flex-direction: row;
+  flex-wrap: wrap;
+  color: var(--text-primary);
+}
+
+.infobar {
+  background-color: var(--card-bg);
+  height: 100%;
+  padding: 10px;
+  font-size: 14px;
+  display: flex;
+  justify-content: center;
+  border-radius: 0 0 10px 10px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.2);
+  transition: all 0.3s ease;
+}
+
+.infobar:hover {
+  background-color: var(--darker-bg);
+}
+
+/* Parallax Sections */
+.parallax {
+  background-attachment: fixed;
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: cover;
+  position: relative;
+  overflow: hidden;
+}
+
+.parallax::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0, 0, 0, 0.4);
+  z-index: 1;
+}
+
+.parallax > * {
+  position: relative;
+  z-index: 2;
+}
+
+/* Main page - 1 -> iPhone 14 Pro */
+.mainpage1 {
+  background-image: url("https://www.apple.com/in/home/images/heroes/iphone-14-pro/hero_iphone14pro_spring__9xo85pm6sbmm_largetall.jpg");
+  height: 588px;
+  background-position: center -35px;
+  background-position-x: center;
+}
+
+.mp1-text {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  color: white;
+  padding-top: 80px;
+}
+
+.mp1-title1 {
+  margin-top: 30px;
+  font-size: 50px;
+  font-weight: bolder;
+  text-shadow: 0 2px 10px rgba(0, 0, 0, 0.5);
+}
+
+.mp1-title2 {
+  font-size: 25px;
+  text-shadow: 0 2px 5px rgba(0, 0, 0, 0.5);
+}
+
+.mainpagelink {
+  font-size: 20px;
+  margin-top: 20px;
+}
+
+.mainpagelink a {
+  margin: 0 15px;
+  padding: 8px 15px;
+  border-radius: 20px;
+  transition: all 0.3s ease;
+}
+
+.mainpagelink a:hover {
+  background-color: rgba(255, 255, 255, 0.1);
+  text-decoration: none;
+}
+
+/* Main page - 2 -> iPhone 14 */
+.mainpage2 {
+  background-image: url("https://www.apple.com/in/home/heroes/iphone-14/images/hero_iphone14_yellow__eun20sn4imi6_largetall.jpg");
+  background-position-x: center;
+  height: 82vh;
+  width: 100vw;
+}
+
+.mp-default-text {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  color: var(--text-primary);
+  line-height: 30px;
+  padding-top: 80px;
+}
+
+.mp2-title1 {
+  margin-top: 60px;
+  font-size: 50px;
+  font-weight: bolder;
+  margin-bottom: 15px;
+  text-shadow: 0 2px 10px rgba(0, 0, 0, 0.5);
+}
+
+.mp2-desc {
+  font-size: 23px;
+  text-shadow: 0 2px 5px rgba(0, 0, 0, 0.5);
+}
+
+/* Main page - 3 -> Apple watch */
+.mainpage3 {
+  background-image: url("https://www.apple.com/in/home/images/heroes/apple-watch-series-8/hero_apple_watch_series_8_spring__b1y8wb7xjc9y_largetall.jpg");
+  height: 78vh;
+  background-position-x: center;
+}
+
+.mp3desc {
+  font-size: 23px;
+  color: white;
+  margin-bottom: 15px;
+  text-shadow: 0 2px 5px rgba(0, 0, 0, 0.5);
+}
+
+/* Product Grid with Hover Effects */
+.mainpage4 {
+  background-color: var(--darker-bg);
+  display: flex;
+  flex-wrap: wrap;
+  padding: 20px;
+  justify-content: center;
+}
+
+.grid-item {
+  flex-basis: calc(50% - 40px);
+  margin: 20px;
+  border-radius: 15px;
+  overflow: hidden;
+  position: relative;
+  transition: all 0.5s cubic-bezier(0.25, 0.8, 0.25, 1);
+  box-shadow: 0 4px 30px rgba(0, 0, 0, 0.3);
+}
+
+.grid-item:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 15px 35px rgba(0, 0, 0, 0.4);
+}
+
+.product-card {
+  height: 560px;
+  background-size: cover;
+  background-position: center;
+  position: relative;
+}
+
+.product-card::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: linear-gradient(to bottom, 
+    rgba(0, 0, 0, 0.7) 0%, 
+    rgba(0, 0, 0, 0.5) 50%, 
+    rgba(0, 0, 0, 0.7) 100%);
+  transition: opacity 0.5s ease;
+}
+
+.product-card:hover::before {
+  opacity: 0.8;
+}
+
+.mp-default-text {
+  position: relative;
+  z-index: 2;
+  text-align: center;
+}
+
+.applewatchlogo {
+  margin-top: 60px;
+}
+
+.applewatchcontainer {
+  margin-top: 50px;
+}
+
+.motherday {
+  margin-top: 50px;
+  font-size: 35px;
+  font-weight: bold;
+  width: 350px;
+  text-align: center;
+  line-height: 40px;
+  text-shadow: 0 2px 5px rgba(0, 0, 0, 0.5);
+}
+
+.motherday2 {
+  margin-top: 10px;
+  width: 250px;
+  text-align: center;
+  line-height: 20px;
+  font-size: 18px;
+  margin-bottom: 10px;
+  text-shadow: 0 2px 5px rgba(0, 0, 0, 0.5);
+}
+
+.promo1 {
+  background-image: url("https://www.apple.com/v/home/az/images/promos/iphone-tradein/iphone_tradein_promo__d5au3rkw5kuq_large.jpg");
+  background-position-x: center;
+}
+
+.promo2 {
+  background-image: url("https://www.apple.com/v/home/az/images/promos/wwdc23-announce/promo_wwdc23__b68ptht3mro2_large.jpg");
+  background-position-x: center;
+}
+
+.promo3 {
+  background-image: url("https://www.apple.com/v/home/az/images/promos/ipad/promo_ipad__fioegapg12qi_large.jpg");
+  background-position-x: center;
+}
+
+.promo4 {
+  background-image: url("https://www.apple.com/v/home/az/images/promos/macbook-pro-14-and-16/promo_mbp__ek7p477bkp6q_large.jpg");
+  background-position-x: center;
+}
+
+.promo5 {
+  background-image: url("https://www.apple.com/v/home/az/images/promos/mothers-day-2023/airpods/promo__sw58lbodkmqq_large.jpg");
+  background-position-x: center;
+}
+
+.promo6 {
+  background-image: url("https://www.apple.com/in/home/promos/apple-watch-ultra/images/promo_apple_watch_ultra__gnsqulvdc4a6_large.jpg");
+  background-position-x: center;
+}
+
+#ipadtitle {
+  margin-top: 50px;
+  font-size: 36px;
+  font-weight: bolder;
+  text-shadow: 0 2px 5px rgba(0, 0, 0, 0.5);
+}
+
+#mactitle {
+  margin-top: 50px;
+  font-size: 36px;
+  font-weight: bolder;
+  color: white;
+  text-shadow: 0 2px 5px rgba(0, 0, 0, 0.5);
+}
+
+#macdescription {
+  margin-top: 10px;
+  color: white;
+  font-size: 19px;
+  text-shadow: 0 2px 5px rgba(0, 0, 0, 0.5);
+}
+
+.appletradein {
+  margin-top: 50px;
+}
+
+.wwdc23 {
+  margin-top: 350px;
+}
+
+.wwdc23text {
+  color: white;
+  text-shadow: 0 2px 5px rgba(0, 0, 0, 0.5);
+}
+
+/* Footer */
+footer {
+  background-color: var(--card-bg);
+  height: 100%;
+  display: flex;
+  justify-content: center;
+  padding: 40px 20px;
+  border-top: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.footertext1 {
+  margin: 25px;
+  width: 820px;
+  font-size: 13px;
+  color: var(--text-secondary);
+  line-height: 1.6;
+}
+
+/* Animations */
+@keyframes float {
+  0% { transform: translateY(0px); }
+  50% { transform: translateY(-10px); }
+  100% { transform: translateY(0px); }
+}
+
+.floating {
+  animation: float 3s ease-in-out infinite;
+}
+
+/* Scroll Animations */
+[data-scroll] {
+  opacity: 0;
+  transition: opacity 0.5s ease, transform 0.5s ease;
+}
+
+[data-scroll="fadeIn"] {
+  transform: translateY(30px);
+}
+
+[data-scroll="fadeIn"].is-visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+[data-scroll="fadeLeft"] {
+  transform: translateX(-30px);
+}
+
+[data-scroll="fadeLeft"].is-visible {
+  opacity: 1;
+  transform: translateX(0);
+}
+
+[data-scroll="fadeRight"] {
+  transform: translateX(30px);
+}
+
+[data-scroll="fadeRight"].is-visible {
+  opacity: 1;
+  transform: translateX(0);
+}
+
+/* Smooth Scroll Base */
+html {
+  scroll-behavior: smooth;
+}
+
+/* Color Themes */
+:root {
+  /* Default Dark Theme */
+  --dark-bg: #121212;
+  --darker-bg: #0a0a0a;
+  --card-bg: #1e1e1e;
+  --text-primary: #ffffff;
+  --text-secondary: #aaaaaa;
+  --accent-color: #0071e3;
+  --accent-hover: #2997ff;
+  --glass-effect: rgba(30, 30, 30, 0.7);
+}
+
+/* Blue Theme */
+[data-theme="blue"] {
+  --accent-color: #0071e3;
+  --accent-hover: #2997ff;
+  --glass-effect: rgba(0, 65, 125, 0.7);
+}
+
+/* Purple Theme */
+[data-theme="purple"] {
+  --accent-color: #8e44ad;
+  --accent-hover: #9b59b6;
+  --glass-effect: rgba(93, 52, 117, 0.7);
+}
+
+/* Red Theme */
+[data-theme="red"] {
+  --accent-color: #e74c3c;
+  --accent-hover: #c0392b;
+  --glass-effect: rgba(125, 35, 25, 0.7);
+}
+
+/* Green Theme */
+[data-theme="green"] {
+  --accent-color: #2ecc71;
+  --accent-hover: #27ae60;
+  --glass-effect: rgba(35, 125, 65, 0.7);
+}
+
+/* Theme Switcher */
+.theme-switcher {
+  position: fixed;
+  bottom: 20px;
+  right: 20px;
+  display: flex;
+  gap: 10px;
+  z-index: 1000;
+  background: var(--card-bg);
+  padding: 10px;
+  border-radius: 20px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.3);
+}
+
+.theme-option {
+  width: 25px;
+  height: 25px;
+  border-radius: 50%;
+  cursor: pointer;
+  transition: transform 0.3s ease;
+  border: 2px solid var(--text-primary);
+}
+
+.theme-option:hover {
+  transform: scale(1.1);
+}
+
+.theme-option[data-theme="default"] {
+  background: #121212;
+}
+
+.theme-option[data-theme="blue"] {
+  background: #0071e3;
+}
+
+.theme-option[data-theme="purple"] {
+  background: #8e44ad;
+}
+
+.theme-option[data-theme="red"] {
+  background: #e74c3c;
+}
+
+.theme-option[data-theme="green"] {
+  background: #2ecc71;
+}
+
+/* Enhanced Product Hover Effects */
+.product-card {
+  position: relative;
+  overflow: hidden;
+  transition: all 0.5s cubic-bezier(0.25, 0.8, 0.25, 1);
+}
+
+.product-card::after {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: linear-gradient(135deg, 
+    rgba(0, 113, 227, 0.1) 0%, 
+    rgba(0, 113, 227, 0.3) 100%);
+  opacity: 0;
+  transition: opacity 0.5s ease;
+}
+
+.product-card:hover::after {
+  opacity: 1;
+}
+
+.product-card .mp-default-text {
+  transition: transform 0.5s ease;
+}
+
+.product-card:hover .mp-default-text {
+  transform: scale(1.05);
+}
+
+.product-card .mainpagelink a {
+  transform: translateY(20px);
+  opacity: 0;
+  transition: all 0.5s ease;
+  transition-delay: 0.1s;
+}
+
+.product-card:hover .mainpagelink a {
+  transform: translateY(0);
+  opacity: 1;
+}
+
+/* Product Specific Hover Effects */
+.promo1:hover {
+  background-blend-mode: multiply;
+  background-color: rgba(0, 113, 227, 0.2);
+}
+
+.promo2:hover {
+  background-blend-mode: multiply;
+  background-color: rgba(142, 68, 173, 0.2);
+}
+
+.promo3:hover {
+  background-blend-mode: multiply;
+  background-color: rgba(231, 76, 60, 0.2);
+}
+
+.promo4:hover {
+  background-blend-mode: multiply;
+  background-color: rgba(46, 204, 113, 0.2);
+}
+
+.promo5:hover {
+  background-blend-mode: multiply;
+  background-color: rgba(241, 196, 15, 0.2);
+}
+
+.promo6:hover {
+  background-blend-mode: multiply;
+  background-color: rgba(52, 152, 219, 0.2);
+}
+
+/* Smooth Scrolling Enhancement */
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  
+  .product-card, 
+  .product-card::after,
+  .product-card .mp-default-text,
+  .product-card .mainpagelink a {
+    transition: none !important;
+  }
+}
